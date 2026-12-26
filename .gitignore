@@ -1,0 +1,36 @@
+# Archivos de configuración y credenciales
+.env
+.env.*
+!.env.example
+.pgpass
+*.pem
+*.key
+
+# Copias de seguridad y volcados de bases de datos
+*.sql.backup
+*.dump
+*.bak
+*_completa.sql
+
+# Archivos temporales
+*.log
+*.tmp
+*.swp
+~*
+
+# Archivos de Windows
+Thumbs.db
+Desktop.ini
+
+# Archivos de editores
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Archivos de sistema
+.DS_Store
